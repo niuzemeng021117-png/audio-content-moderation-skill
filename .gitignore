@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+.aime/
+policy/
+*_asr_segments.json
+*_moderation_report.lark.md
+*.mp3
+*.wav
+*.m4a
+*.aac
